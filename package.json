@@ -45,11 +45,11 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",
-    "@rspack/core": "^2.3.2",
+    "@rspack/core": "^2.3.4",
     "@rstackjs/test-utils": "^1.0.0",
     "@types/fs-extra": "^11.0.4",
     "@types/micromatch": "^4.0.10",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "@types/normalize-path": "^3.0.2",
     "chokidar": "^6.0.0",
     "eslint": "^9.39.5",
@@ -67,7 +67,7 @@
       "optional": true
     }
   },
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.23.0",
   "engines": {
     "node": ">= 20.19.0"
   }
